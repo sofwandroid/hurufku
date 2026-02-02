@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Belajar Membaca Huruf Lanjut</title>
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1><i class="fas fa-book-open"></i> Belajar Membaca Huruf</h1>
+  <p>Tekan huruf a-z pada keyboard:</p>
+
+  <input type="text" id="inputHuruf" maxlength="1" autofocus />
+
+  <div id="tampilTeks"></div>
+
+  <div class="button-container">
+    <button id="btnReset"><i class="fas fa-rotate-right"></i> Reset</button>
+  </div>
+
+  <button id="scrollTopBtn" title="Kembali ke atas">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <div id="popupDonasi" class="popup-donasi">
+    <div class="popup-content">
+      <button class="btn-close" onclick="tutupPopupDonasi()">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <h3>Dukung Aplikasi Ini </h3>
+      <p>Aplikasi ini gratis dan terus dikembangkan. Yuk bantu dengan donasi agar makin baik!</p>
+      <div class="popup-buttons">
+        <a href="https://trakteer.id/wanshakreasi" target="_blank" class="btn-donasi">    
+          Dukung via Trakteer
+        </a>
+      </div>
+      <div class="copyright">
+        &copy; 2025 Sofwan. All rights reserved.
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding-top: 60px;
+  background-color: #f2fbf2;
+  margin: 0;
+}
+
+h1 {
+  font-size: 40px;
+  color: #2ecc71;
+  margin-bottom: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+p {
+  font-size: 18px;
+  color: #555;
+}
+
+#inputHuruf {
+  position: absolute;
+  opacity: 0;
+}
+
+#tampilTeks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 90%;
+  min-height: 120px;
+  border-bottom: 2px solid #ccc;
+  scroll-behavior: smooth;
+}
+
+.huruf {
+  font-size: 80px;
+  font-weight: bold;
+  color: white;
+  padding: 5px 20px;
+  border-radius: 10px;
+  animation: muncul 0.3s ease;
+}
+
+@keyframes muncul {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.button-container {
+  margin-top: 20px;
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #27ae60;
+}
+
+#scrollTopBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  padding: 14px;
+  font-size: 20px;
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+/*pop up dukung kami*/
+.popup-donasi {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #fff;
+  border: 2px solid #f39c12;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 9999;
+  max-width: 280px;
+  display: none;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.popup-content h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #e67e22;
+}
+
+.popup-content p {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.popup-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.btn-donasi {
+  display: inline-flex;
+  align-items: center;
+  background-color: #e74c3c;
+  color: white;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  gap: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-donasi:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+}
+
+.btn-close {
+  position: absolute;  
+  right: 0px;
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  color: #888;
+  cursor: pointer;
+  padding: 0px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+}
+
+.btn-close:hover {
+  color: #ffffff;
+}
+
+.popup-content .copyright {
+  text-align: center;
+  font-size: 12px;
+  color: #7f8c8d;
+  margin-top: 4px;
+}
+.popup-content {
+  position: relative; /* penting agar tombol ❌ posisinya tepat */
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
